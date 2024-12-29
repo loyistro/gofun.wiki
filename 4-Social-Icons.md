@@ -1,4 +1,4 @@
-## Social icons
+## Social Icons
 ```zsh
 # hugo.yaml
 params:
