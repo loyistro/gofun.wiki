@@ -6,7 +6,7 @@ hugo new site <demo-site-name> --format yaml
 
 I prefer `YAML` over `TOML` for the configuration format. If you need to convert formats, you can use online [transform tools](https://transform.tools/toml-to-yaml) or custom scripts to handle the transformation.
 
-## Download the theme
+## Download The Theme
 Hugo themes are stored in the `<demo-site-name>/themes` directory. You can download the theme using one of the following methods:
 
 1. Cloning
